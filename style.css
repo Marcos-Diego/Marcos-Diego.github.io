@@ -18,3 +18,16 @@
     border-top-left-radius: 1.25rem;
     border-top-right-radius: 1.25rem;
 }
+
+.tags {
+    display: flex;
+    width: 5.19rem;
+    height: 4.2rem;
+    background-color: #383838;
+    align-items: center;
+}
+
+.tags svg {
+    width: 8.3px;
+    height: 8.3px;
+}
